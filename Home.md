@@ -15,3 +15,8 @@
 |U1        |AMS1117-3.3          |[C6186](https://lcsc.com/product-detail/Low-Dropout-Regulators-LDO_AMS_AMS1117-3-3_AMS1117-3-3_C6186.html)  |
 |U2        |CH340C               |[C84681](https://lcsc.com/product-detail/USB_CH340C_C84681.html) |
 |USB1      |Micro USB-B 5P_C40942|[C40942](https://lcsc.com/product-detail/USB-Connectors_Jing-Extension-of-the-Electronic-Co-LCSC-micro-5PAll-posts-are-not-guided-Flat-welding-High-temperature_C40942.html) |
+
+### Schematic
+<p align="center">
+    <img src="https://github.com/justcallmekoko/ESP8266-Business-Card/blob/master/design/Schematic_ESP8266-ESP12-Business-Card-4_ESP8266-ESP12-Business-Card-4-Schematic_20190524164315.png">
+</p>
